@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Casos de Teste Tradicionais — API de Cadastro</h1><h2>Referência</h2><p><strong>Endpoint:</strong> <code inline="">POST /api/register</code></p><p><strong>Funcionalidade:</strong> Cadastro de usuário</p><p><strong>Aplicação:</strong> Travel Planner</p><p><strong>Campos obrigatórios:</strong></p>
+<!--StartFragment--><html><head></head><body><h1>Casos de Teste — API de Cadastro</h1><h2>Referência</h2><p><strong>Endpoint:</strong> <code inline="">POST /api/register</code></p><p><strong>Funcionalidade:</strong> Cadastro de usuário</p><p><strong>Aplicação:</strong> Travel Planner</p><p><strong>Campos obrigatórios:</strong></p>
 Campo | Regra
 -- | --
 name | Obrigatório, mínimo de 2 e máximo de 100 caracteres
