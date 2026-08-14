@@ -476,9 +476,9 @@ interno
 
 ## 3. Matriz de Cobertura
 
-  ID           Cenario                           Resultado esperado
+  ID           |Cenario                           |Resultado esperado
   ------------ --------------------------------- -----------------------------
-  CT-API-001   Cadastro com dados validos        `201 Created`
+  CT-API-001   |Cadastro com dados validos        |`201 Created`
   CT-API-002   Cadastro com body vazio           Erro de validacao
   CT-API-003   Nome nao informado                `400 Bad Request`
   CT-API-004   Nome com menos de 2 caracteres    `400 Bad Request`
@@ -498,3 +498,27 @@ possui cobertura no arquivo:
 
 Os demais casos podem ser utilizados como base para ampliacao da
 cobertura automatizada da API.
+
+## Cenários recomendados para automação
+
+* **CT-API-001:** cadastro realizado com sucesso.
+* **CT-API-003:** validação de nome obrigatório.
+* **CT-API-004:** validação do tamanho mínimo do nome.
+* **CT-API-005:** validação de e-mail obrigatório.
+* **CT-API-006:** validação do formato do e-mail.
+* **CT-API-007:** validação de senha obrigatória.
+* **CT-API-008:** validação do tamanho mínimo da senha.
+* **CT-API-009:** tentativa de cadastro utilizando e-mail já existente.
+
+---
+
+# 5. Observações
+
+* Os casos foram elaborados com base no contrato definido no `swagger.json`.
+* Os casos seguem uma estrutura inspirada na **ISO/IEC/IEEE 29119-3**.
+* Cada ação possui seu respectivo resultado esperado.
+* O código HTTP `201` representa cadastro realizado com sucesso.
+* O código HTTP `400` representa dados de cadastro inválidos.
+* O código HTTP `409` representa conflito causado por e-mail já cadastrado.
+* O código HTTP `500` representa erro interno durante o processamento do cadastro.
+* O contrato da API deve ser considerado a referência para definição dos resultados esperados.
