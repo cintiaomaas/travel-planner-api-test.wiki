@@ -476,18 +476,18 @@ interno
 
 ## 3. Matriz de Cobertura
 
-  ID           |Cenario                           |Resultado esperado
-  ------------ --------------------------------- -----------------------------
-  CT-API-001   |Cadastro com dados validos        |`201 Created`
-  CT-API-002   Cadastro com body vazio           Erro de validacao
-  CT-API-003   Nome nao informado                `400 Bad Request`
-  CT-API-004   Nome com menos de 2 caracteres    `400 Bad Request`
-  CT-API-005   E-mail nao informado              `400 Bad Request`
-  CT-API-006   E-mail em formato invalido        `400 Bad Request`
-  CT-API-007   Senha nao informada               `400 Bad Request`
-  CT-API-008   Senha com menos de 8 caracteres   `400 Bad Request`
-  CT-API-009   E-mail ja cadastrado              `409 Conflict`
-  CT-API-010   Erro interno no cadastro          `500 Internal Server Error`
+| ID             | Cenário                         | Resultado Esperado          |
+| -------------- | ------------------------------- | --------------------------- |
+| **CT-API-001** | Cadastro com dados válidos      | `201 Created`               |
+| **CT-API-002** | Cadastro com body vazio         | Erro de validação           |
+| **CT-API-003** | Nome não informado              | `400 Bad Request`           |
+| **CT-API-004** | Nome com menos de 2 caracteres  | `400 Bad Request`           |
+| **CT-API-005** | E-mail não informado            | `400 Bad Request`           |
+| **CT-API-006** | E-mail em formato inválido      | `400 Bad Request`           |
+| **CT-API-007** | Senha não informada             | `400 Bad Request`           |
+| **CT-API-008** | Senha com menos de 8 caracteres | `400 Bad Request`           |
+| **CT-API-009** | E-mail já cadastrado            | `409 Conflict`              |
+| **CT-API-010** | Erro interno no cadastro        | `500 Internal Server Error` |
 
 ## 4. Cobertura Automatizada
 
