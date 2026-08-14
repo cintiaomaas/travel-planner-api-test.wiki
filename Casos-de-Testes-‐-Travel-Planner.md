@@ -1,12 +1,15 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Casos de Teste — API de Cadastro</h1><h2>Referência</h2><p><strong>Endpoint:</strong> <code inline="">POST /api/register</code></p><p><strong>Funcionalidade:</strong> Cadastro de usuário</p><p><strong>Aplicação:</strong> Travel Planner</p><p><strong>Campos obrigatórios:</strong></p>
-Campo | Regra
+<!--StartFragment--><html><head></head><body><h1>Casos de Teste Tradicionais — API de Cadastro</h1><h2>1. Informações Gerais</h2>
+Item | Descrição
 -- | --
-name | Obrigatório, mínimo de 2 e máximo de 100 caracteres
-email | Obrigatório, formato de e-mail válido e máximo de 254 caracteres
-password | Obrigatório, mínimo de 8 e máximo de 128 caracteres
+Funcionalidade | Cadastro de usuário
+Endpoint | POST /api/register
+Aplicação | Travel Planner
+Tipo de teste | Teste de API
+Referência | ISO/IEC/IEEE 29119-3
+Contrato da API | swagger.json
 
-<h2>Observação sobre os testes automatizados</h2><p>O cenário atualmente implementado em <code inline="">register.spec.js</code> cobre apenas o envio de um body vazio para <code inline="">POST /api/register</code>.</p><p>Para deixar a automação alinhada com estes casos tradicionais, ainda podem ser criados testes automatizados correspondentes principalmente aos casos:</p><ul><li><p>CT-API-001 — sucesso;</p></li><li><p>CT-API-003 — nome obrigatório;</p></li><li><p>CT-API-004 — tamanho mínimo do nome;</p></li><li><p>CT-API-005 — e-mail obrigatório;</p></li><li><p>CT-API-006 — formato de e-mail;</p></li><li><p>CT-API-007 — senha obrigatória;</p></li><li><p>CT-API-008 — tamanho mínimo da senha;</p></li><li><p>CT-API-009 — e-mail duplicado.</p></li></ul></body></html><!--EndFragment-->
+<hr><h1>4. Cobertura Automatizada</h1><p>Atualmente, o cenário de envio do cadastro sem os campos obrigatórios possui cobertura no arquivo:</p><p><code inline="">tests/register/register.spec.js</code></p><p>Os demais casos podem ser utilizados como base para ampliação da cobertura automatizada da API.</p><h2>Cenários recomendados para automação</h2><ul><li><p><strong>CT-API-001:</strong> cadastro realizado com sucesso.</p></li><li><p><strong>CT-API-003:</strong> validação de nome obrigatório.</p></li><li><p><strong>CT-API-004:</strong> validação do tamanho mínimo do nome.</p></li><li><p><strong>CT-API-005:</strong> validação de e-mail obrigatório.</p></li><li><p><strong>CT-API-006:</strong> validação do formato do e-mail.</p></li><li><p><strong>CT-API-007:</strong> validação de senha obrigatória.</p></li><li><p><strong>CT-API-008:</strong> validação do tamanho mínimo da senha.</p></li><li><p><strong>CT-API-009:</strong> tentativa de cadastro utilizando e-mail já existente.</p></li></ul><hr><h1>5. Observações</h1><ul><li><p>Os casos foram elaborados com base no contrato definido no <code inline="">swagger.json</code>.</p></li><li><p>Os casos seguem uma estrutura inspirada na <strong>ISO/IEC/IEEE 29119-3</strong>.</p></li><li><p>Cada ação possui seu respectivo resultado esperado.</p></li><li><p>O código HTTP <code inline="">201</code> representa cadastro realizado com sucesso.</p></li><li><p>O código HTTP <code inline="">400</code> representa dados de cadastro inválidos.</p></li><li><p>O código HTTP <code inline="">409</code> representa conflito causado por e-mail já cadastrado.</p></li><li><p>O código HTTP <code inline="">500</code> representa erro interno durante o processamento do cadastro.</p></li><li><p>O contrato da API deve ser considerado a referência para definição dos resultados esperados.</p></li></ul></body></html><!--EndFragment-->
 </body>
 </html>
