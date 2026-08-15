@@ -57,3 +57,30 @@ Os casos contemplam cenários de **sucesso e falha**, considerando as regras e p
 Levantamento dos principais riscos identificados durante a análise e execução dos testes da API.
 
 ---
+
+## 🔌 Endpoints testados
+
+Os testes automatizados estão organizados por funcionalidade:
+
+```text
+tests/
+├── auth/
+│   └── auth.spec.js
+├── currency/
+│   └── currency.spec.js
+├── openapi/
+│   └── openapi.spec.js
+└── register/
+    └── register.spec.js
+```
+
+Atualmente são realizadas validações relacionadas a:
+
+- 🔐 autenticação;
+- 👤 cadastro de usuários;
+- 💱 conversão de moedas;
+- 📄 especificação OpenAPI.
+
+Essa organização facilita a manutenção dos testes e a identificação dos cenários relacionados a cada funcionalidade.
+
+---
