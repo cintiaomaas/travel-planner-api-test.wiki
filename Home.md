@@ -1,15 +1,15 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>🧪 Travel Planner — Testes de API</h1><p>Bem-vindo à documentação de testes de API do <strong>Travel Planner</strong>.</p><p>Este projeto tem como objetivo validar a qualidade e o comportamento dos endpoints da aplicação Travel Planner por meio de <strong>testes automatizados de API utilizando Playwright</strong>.</p><p>A documentação desta Wiki reúne os principais artefatos de qualidade produzidos durante o projeto, incluindo casos de teste, análise de riscos e informações relacionadas às validações realizadas.</p><hr><h2>🎯 Objetivo do projeto</h2><p>Garantir a qualidade dos serviços disponibilizados pela API do Travel Planner, validando respostas, regras de negócio, contratos e comportamentos esperados dos endpoints.</p><p>O projeto contempla:</p><ul><li><p>testes automatizados de API;</p></li><li><p>validação de endpoints;</p></li><li><p>validação de códigos de status HTTP;</p></li><li><p>validação dos dados retornados pela API;</p></li><li><p>validação de cenários de sucesso e falha;</p></li><li><p>validação da especificação OpenAPI;</p></li><li><p>documentação de casos de teste;</p></li><li><p>análise de riscos;</p></li><li><p>execução automatizada através do GitHub Actions;</p></li><li><p>publicação dos relatórios de execução no GitHub Pages.</p></li></ul><hr><h2>🛠 Tecnologias utilizadas</h2>
-Tecnologia | Utilização
--- | --
-Playwright | Automação dos testes de API
-JavaScript | Desenvolvimento dos testes
-Node.js | Ambiente de execução
+Tecnologia        | Utilização
+--------------    | --------------------------
+Playwright        | Automação dos testes de API
+JavaScript        | Desenvolvimento dos testes
+Node.js           | Ambiente de execução
 Swagger / OpenAPI | Documentação e validação da API
-GitHub Actions | Integração contínua
-GitHub Pages | Publicação dos relatórios
-GitHub Wiki | Documentação dos testes
+GitHub Actions    | Integração contínua
+GitHub Pages      | Publicação dos relatórios
+GitHub Wiki       | Documentação dos testes
 
 <hr><h2>📚 Documentação de testes</h2><p>A Wiki concentra os principais artefatos produzidos durante o processo de testes da API.</p><h3>📋 <a href="https://chatgpt.com/c/Casos-de-Testes">Casos de Testes</a></h3><p>Documentação dos cenários de teste utilizados para validar os endpoints da API, contendo pré-condições, ações, resultados esperados e pós-condições.</p><p>Os casos contemplam cenários de <strong>sucesso e falha</strong>, considerando as regras e possíveis respostas de cada endpoint.</p><h3>⚠️ <a href="https://chatgpt.com/c/Riscos-do-Produto">Riscos do Produto</a></h3><p>Levantamento dos principais riscos identificados durante a análise e execução dos testes da API.</p><hr><h2>🔌 Endpoints testados</h2><p>Os testes automatizados estão organizados por funcionalidade:</p><pre><code class="language-text">tests/
 ├── auth/
@@ -25,7 +25,7 @@ GitHub Wiki | Documentação dos testes
 </code></pre><p>A URL utilizada pelos testes pode ser configurada através da variável de ambiente:</p><pre><code class="language-env">API_BASE_URL=http://localhost:3000
 </code></pre><p>Dessa forma, a mesma suíte pode ser executada apontando para diferentes ambientes.</p><p>Para informações completas sobre instalação e configuração, consulte o <a href="https://github.com/cintiaomaas/travel-planner-api-test#readme">README do projeto</a>.</p><hr><h2>🔄 Integração Contínua</h2><p>Os testes são executados automaticamente através do <strong>GitHub Actions</strong>.</p><p>O projeto possui workflows responsáveis pela:</p><ul><li><p>execução automatizada dos testes;</p></li><li><p>geração do relatório do Playwright;</p></li><li><p>publicação do relatório através do GitHub Pages.</p></li></ul><p>O relatório é publicado mesmo quando existem testes com falha, permitindo analisar os detalhes da execução e identificar os cenários que apresentaram problemas.</p><hr><h2>📊 Relatório dos testes</h2><p>Os resultados das execuções podem ser consultados através do relatório HTML gerado pelo Playwright e publicado no GitHub Pages.</p><p>➡️ <a href="https://cintiaomaas.github.io/travel-planner-api-test/">Visualizar relatório dos testes</a></p><p>O relatório facilita a análise das execuções, apresentando os testes executados, resultados e detalhes das possíveis falhas encontradas.</p><hr><h2>🐛 Registro de defeitos</h2><p>Problemas identificados durante as validações podem ser registrados através das <strong>Issues do GitHub</strong>, permitindo documentar e acompanhar os defeitos encontrados durante o processo de testes.</p><p>➡️ <a href="https://github.com/cintiaomaas/travel-planner-api-test/issues">Visualizar Issues</a></p><hr><h2>🔗 Links importantes</h2><ul><li><p>🖥️ <a href="https://meu-travel-planner.vercel.app/">Aplicação Travel Planner</a></p></li><li><p>🧪 <a href="https://github.com/cintiaomaas/travel-planner-api-test">Repositório de Testes de API</a></p></li><li><p>📊 <a href="https://cintiaomaas.github.io/travel-planner-api-test/">Relatório Playwright</a></p></li><li><p>🐛 <a href="https://github.com/cintiaomaas/travel-planner-api-test/issues">Issues</a></p></li><li><p>⚙️ <a href="https://github.com/cintiaomaas/travel-planner-api-test/actions">GitHub Actions</a></p></li></ul><hr><h2>👩‍💻 Sobre o projeto</h2><p>Este projeto foi desenvolvido com foco na aplicação prática de <strong>testes de API</strong>, abrangendo desde a análise da documentação e criação dos cenários até a automação, integração contínua e publicação dos resultados.</p><p>O objetivo é demonstrar uma abordagem estruturada de qualidade, combinando documentação, automação e análise dos resultados dos testes.</p></body></html><!--EndFragment-->
 </body>
-</html># 🧪 Travel Planner — Testes de API
+</html> 🧪 Travel Planner — Testes de API
 
 Bem-vindo à documentação de testes de API do **Travel Planner**.
 
