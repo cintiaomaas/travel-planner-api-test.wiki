@@ -110,3 +110,21 @@ O relatório é publicado mesmo quando existem testes com falha, permitindo anal
 ➡️ [Visualizar GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)
 
 ---
+
+## 📊 Relatório dos testes
+
+Os resultados das execuções podem ser consultados através do relatório HTML gerado pelo Playwright e publicado no **GitHub Pages**.
+
+➡️ [Visualizar relatório dos testes](https://cintiaomaas.github.io/travel-planner-api-test/)
+
+O relatório permite acompanhar os testes executados, seus resultados e os detalhes de possíveis falhas encontradas durante a execução.
+
+---
+
+## 🐛 Registro de defeitos
+
+Os problemas identificados durante as validações são registrados através das **Issues do GitHub**, permitindo documentar e acompanhar os defeitos encontrados durante os testes.
+
+➡️ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-api-test/issues)
+
+---
