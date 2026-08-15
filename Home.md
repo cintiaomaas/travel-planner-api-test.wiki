@@ -187,9 +187,3 @@ Problemas identificados durante as validações podem ser registrados através d
 * ⚙️ [[GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)](https://github.com/cintiaomaas/travel-planner-api-test/actions)
 
 ---
-
-## 👩‍💻 Sobre o projeto
-
-Este projeto foi desenvolvido com foco na aplicação prática de **testes de API**, abrangendo desde a análise da documentação e criação dos cenários até a automação, integração contínua e publicação dos resultados.
-
-O objetivo é demonstrar uma abordagem estruturada de qualidade, combinando documentação, automação e análise dos resultados dos testes.
