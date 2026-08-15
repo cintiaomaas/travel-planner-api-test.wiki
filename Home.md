@@ -128,3 +128,15 @@ Os problemas identificados durante as validações são registrados através das
 ➡️ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-api-test/issues)
 
 ---
+
+## 🔗 Links importantes
+
+- 🖥️ [Aplicação Travel Planner](https://meu-travel-planner.vercel.app/)
+- 🧪 [Repositório de Testes de API](https://github.com/cintiaomaas/travel-planner-api-test)
+- 📄 [Swagger / OpenAPI](https://github.com/cintiaomaas/travel-planner-api-test/blob/main/swagger.json)
+- 📊 [Relatório Playwright](https://cintiaomaas.github.io/travel-planner-api-test/)
+- 🐛 [Issues](https://github.com/cintiaomaas/travel-planner-api-test/issues)
+- ⚙️ [GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)
+
+---
+
