@@ -84,3 +84,29 @@ Atualmente são realizadas validações relacionadas a:
 Essa organização facilita a manutenção dos testes e a identificação dos cenários relacionados a cada funcionalidade.
 
 ---
+
+## 📄 Swagger / OpenAPI
+
+O projeto possui o arquivo `swagger.json`, utilizado como referência para a especificação da API.
+
+Além dos testes funcionais dos endpoints, a suíte possui testes específicos para validar a especificação **OpenAPI**, contribuindo para garantir a consistência do contrato da API.
+
+➡️ [Visualizar swagger.json](https://github.com/cintiaomaas/travel-planner-api-test/blob/main/swagger.json)
+
+---
+
+## 🔄 Integração Contínua
+
+Os testes são executados automaticamente através do **GitHub Actions**.
+
+O projeto possui workflows responsáveis pela:
+
+- execução automatizada dos testes;
+- geração do relatório do Playwright;
+- publicação do relatório através do GitHub Pages.
+
+O relatório é publicado mesmo quando existem testes com falha, permitindo analisar os detalhes da execução e identificar os cenários que apresentaram problemas.
+
+➡️ [Visualizar GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)
+
+---
