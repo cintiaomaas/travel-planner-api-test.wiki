@@ -1,15 +1,16 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>🧪 Travel Planner — Testes de API</h1><p>Bem-vindo à documentação de testes de API do <strong>Travel Planner</strong>.</p><p>Este projeto tem como objetivo validar a qualidade e o comportamento dos endpoints da aplicação Travel Planner por meio de <strong>testes automatizados de API utilizando Playwright</strong>.</p><p>A documentação desta Wiki reúne os principais artefatos de qualidade produzidos durante o projeto, incluindo casos de teste, análise de riscos e informações relacionadas às validações realizadas.</p><hr><h2>🎯 Objetivo do projeto</h2><p>Garantir a qualidade dos serviços disponibilizados pela API do Travel Planner, validando respostas, regras de negócio, contratos e comportamentos esperados dos endpoints.</p><p>O projeto contempla:</p><ul><li><p>testes automatizados de API;</p></li><li><p>validação de endpoints;</p></li><li><p>validação de códigos de status HTTP;</p></li><li><p>validação dos dados retornados pela API;</p></li><li><p>validação de cenários de sucesso e falha;</p></li><li><p>validação da especificação OpenAPI;</p></li><li><p>documentação de casos de teste;</p></li><li><p>análise de riscos;</p></li><li><p>execução automatizada através do GitHub Actions;</p></li><li><p>publicação dos relatórios de execução no GitHub Pages.</p></li></ul><hr><h2>🛠 Tecnologias utilizadas</h2>
-|Tecnologia        | Utilização
-|--------------    | --------------------------------|
-|Playwright        | Automação dos testes de API     |
-|JavaScript        | Desenvolvimento dos testes      |
-|Node.js           | Ambiente de execução            |
-|Swagger / OpenAPI | Documentação e validação da API |
-|GitHub Actions    | Integração contínua             |
-|GitHub Pages      | Publicação dos relatórios       |
-|GitHub Wiki       | Documentação dos testes         |
+
+| Tecnologia        | Utilização                      |
+| ----------------- | ------------------------------- |
+| Playwright        | Automação dos testes de API     |
+| JavaScript        | Desenvolvimento dos testes      |
+| Node.js           | Ambiente de execução            |
+| Swagger / OpenAPI | Documentação e validação da API |
+| GitHub Actions    | Integração contínua             |
+| GitHub Pages      | Publicação dos relatórios       |
+| GitHub Wiki       | Documentação dos testes         |
 
 <hr><h2>📚 Documentação de testes</h2><p>A Wiki concentra os principais artefatos produzidos durante o processo de testes da API.</p><h3>📋 <a href="https://chatgpt.com/c/Casos-de-Testes">Casos de Testes</a></h3><p>Documentação dos cenários de teste utilizados para validar os endpoints da API, contendo pré-condições, ações, resultados esperados e pós-condições.</p><p>Os casos contemplam cenários de <strong>sucesso e falha</strong>, considerando as regras e possíveis respostas de cada endpoint.</p><h3>⚠️ <a href="https://chatgpt.com/c/Riscos-do-Produto">Riscos do Produto</a></h3><p>Levantamento dos principais riscos identificados durante a análise e execução dos testes da API.</p><hr><h2>🔌 Endpoints testados</h2><p>Os testes automatizados estão organizados por funcionalidade:</p><pre><code class="language-text">tests/
 ├── auth/
