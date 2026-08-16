@@ -1,4 +1,4 @@
-# 🧪 Travel Planner — Testes de API
+#  Travel Planner — Testes de API
 
 Bem-vindo à documentação de testes de API do **Travel Planner**.
 
@@ -8,7 +8,7 @@ Esta Wiki reúne os principais artefatos de qualidade produzidos durante o proje
 
 ---
 
-## 🎯 Objetivo do projeto
+##  Objetivo do projeto
 
 Validar os serviços disponibilizados pela API do Travel Planner, verificando respostas, regras de negócio, contratos e comportamentos esperados dos endpoints.
 
@@ -27,7 +27,7 @@ O projeto contempla:
 - publicação dos relatórios no GitHub Pages.
 
 ---
-## 🛠️ Tecnologias utilizadas
+##  Tecnologias utilizadas
 
 | Tecnologia | Utilização |
 |---|---|
@@ -42,23 +42,23 @@ O projeto contempla:
 
 ---
 
-## 📚 Documentação de testes
+##  Documentação de testes
 
 A Wiki concentra os principais artefatos produzidos durante o processo de testes da API.
 
-### 📋 [Casos de Testes](Casos-de-Testes)
+###  [Casos de Testes](Casos-de-Testes)
 
 Documentação dos cenários utilizados para validar os endpoints da API, contendo pré-condições, ações, resultados esperados e pós-condições.
 
 Os casos contemplam cenários de **sucesso e falha**, considerando as regras e possíveis respostas de cada endpoint.
 
-### ⚠️ [Riscos do Produto](Riscos-do-Produto)
+###  [Riscos do Produto](Riscos-do-Produto)
 
 Levantamento dos principais riscos identificados durante a análise e execução dos testes da API.
 
 ---
 
-## 🔌 Endpoints testados
+##  Endpoints testados
 
 Os testes automatizados estão organizados por funcionalidade:
 
@@ -76,26 +76,26 @@ tests/
 
 Atualmente são realizadas validações relacionadas a:
 
-- 🔐 autenticação;
-- 👤 cadastro de usuários;
-- 💱 conversão de moedas;
-- 📄 especificação OpenAPI.
+-  autenticação;
+-  cadastro de usuários;
+-  conversão de moedas;
+-  especificação OpenAPI.
 
 Essa organização facilita a manutenção dos testes e a identificação dos cenários relacionados a cada funcionalidade.
 
 ---
 
-## 📄 Swagger / OpenAPI
+##  Swagger / OpenAPI
 
 O projeto possui o arquivo `swagger.json`, utilizado como referência para a especificação da API.
 
 Além dos testes funcionais dos endpoints, a suíte possui testes específicos para validar a especificação **OpenAPI**, contribuindo para garantir a consistência do contrato da API.
 
-➡️ [Visualizar swagger.json](https://github.com/cintiaomaas/travel-planner-api-test/blob/main/swagger.json)
+ [Visualizar swagger.json](https://github.com/cintiaomaas/travel-planner-api-test/blob/main/swagger.json)
 
 ---
 
-## 🔄 Integração Contínua
+##  Integração Contínua
 
 Os testes são executados automaticamente através do **GitHub Actions**.
 
@@ -107,29 +107,29 @@ O projeto possui workflows responsáveis pela:
 
 O relatório é publicado mesmo quando existem testes com falha, permitindo analisar os detalhes da execução e identificar os cenários que apresentaram problemas.
 
-➡️ [Visualizar GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)
+ [Visualizar GitHub Actions](https://github.com/cintiaomaas/travel-planner-api-test/actions)
 
 ---
 
-## 📊 Relatório dos testes
+##  Relatório dos testes
 
 Os resultados das execuções podem ser consultados através do relatório HTML gerado pelo Playwright e publicado no **GitHub Pages**.
 
-➡️ [Visualizar relatório dos testes](https://cintiaomaas.github.io/travel-planner-api-test/)
+ [Visualizar relatório dos testes](https://cintiaomaas.github.io/travel-planner-api-test/)
 
 O relatório permite acompanhar os testes executados, seus resultados e os detalhes de possíveis falhas encontradas durante a execução.
 
 ---
 
-## 🐛 Registro de defeitos
+##  Registro de defeitos
 
 Os problemas identificados durante as validações são registrados através das **Issues do GitHub**, permitindo documentar e acompanhar os defeitos encontrados durante os testes.
 
-➡️ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-api-test/issues)
+ [Visualizar Issues](https://github.com/cintiaomaas/travel-planner-api-test/issues)
 
 ---
 
-## 🔗 Links importantes
+##  Links importantes
 
 - 🖥️ [Aplicação Travel Planner](https://meu-travel-planner.vercel.app/)
 - 🧪 [Repositório de Testes de API](https://github.com/cintiaomaas/travel-planner-api-test)
